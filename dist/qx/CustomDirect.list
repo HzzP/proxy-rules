@@ -1,0 +1,14 @@
+ip-cidr, 192.168.0.0/16
+ip-cidr, 10.0.0.0/8
+ip-cidr, 172.16.0.0/12
+ip-cidr, 100.64.0.0/10
+host-suffix, local
+host-suffix, lan
+host-suffix, tailscale.com
+host-suffix, ts.net
+host-suffix, zeekrlife.com
+host-suffix, zeekrline.com
+host-suffix, zeekr.com
+host-suffix, deepseek.com
+host-suffix, moonshot.cn
+host-suffix, kimi.ai

@@ -1,0 +1,17 @@
+host, ai.google.dev
+host, aistudio.google.com
+host, bard.google.com
+host, gemini.google.com
+host, geminiweb-pa.clients.google.com
+host, geminiweb-pa.clients6.google.com
+host, generativelanguage.googleapis.com
+host, notebooklm-pa.googleapis.com
+host, notebooklm.google.com
+host-suffix, bard.google.com
+host-suffix, gemini.google.com
+host-suffix, makersuite.google.com
+host-suffix, notebooklm.google
+host-suffix, notebooklm.google.com
+host-suffix, deepmind.com
+host-suffix, deepmind.google
+host-suffix, proactivebackend-pa.googleapis.com
