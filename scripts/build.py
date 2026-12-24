@@ -39,6 +39,8 @@ PIPELINE = [
     ("remote", f"{ACL_BASE}/Ruleset/Sony.list", "游戏平台"),
     ("remote", f"{ACL_BASE}/Ruleset/Steam.list", "游戏平台"),
     ("remote", f"{ACL_BASE}/Ruleset/Nintendo.list", "游戏平台"),
+    # APNs 推送（排在 Apple.list 之前，避免被苹果直连覆盖）
+    ("local", "APNs.list", "节点选择"),
     ("remote", f"{ACL_BASE}/Ruleset/Apple.list", "苹果服务"),
     ("remote", f"{ACL_BASE}/Ruleset/Bing.list", "微软服务"),
     ("remote", f"{ACL_BASE}/Ruleset/OneDrive.list", "微软服务"),
