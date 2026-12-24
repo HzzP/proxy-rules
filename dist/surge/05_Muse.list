@@ -1,4 +1,5 @@
-# Auto-generated Surge ruleset: 05_Muse.list (3)
+# Auto-generated Surge ruleset: 05_Muse.list (4)
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,muse.ai
 DOMAIN,ai.meta.com
+DOMAIN-SUFFIX,metaaivm.com

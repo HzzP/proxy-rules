@@ -1645,10 +1645,11 @@ host-suffix, deepmind.com, Gemini
 host-suffix, deepmind.google, Gemini
 host-suffix, proactivebackend-pa.googleapis.com, Gemini
 
-# === Muse.list -> Muse (3) ===
+# === Muse.list -> Muse (4) ===
 host-suffix, meta.ai, Muse
 host-suffix, muse.ai, Muse
 host, ai.meta.com, Muse
+host-suffix, metaaivm.com, Muse
 
 # === AI_Other.list -> Ai平台 (33) ===
 host-keyword, anthropic, Ai平台
@@ -2255,7 +2256,7 @@ ip-cidr, 173.194.175.188/32, 节点选择
 ip-cidr, 173.194.218.188/32, 节点选择
 ip-cidr, 209.85.233.188/32, 节点选择
 
-# === ProxyGFWlist.list -> 节点选择 (7053) ===
+# === ProxyGFWlist.list -> 节点选择 (7052) ===
 host-suffix, 1password.com, 节点选择
 host-suffix, adguard.org, 节点选择
 host-suffix, bit.no.com, 节点选择
@@ -6064,7 +6065,6 @@ host-suffix, meshrep.com, 节点选择
 host-suffix, mesotw.com, 节点选择
 host-suffix, messenger.com, 节点选择
 host-suffix, meta.com, 节点选择
-host-suffix, metaaivm.com, 节点选择
 host-suffix, metacafe.com, 节点选择
 host-suffix, metacubex.one, 节点选择
 host-suffix, metafilter.com, 节点选择

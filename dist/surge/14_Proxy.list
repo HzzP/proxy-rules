@@ -1,4 +1,4 @@
-# Auto-generated Surge ruleset: 14_Proxy.list (7097)
+# Auto-generated Surge ruleset: 14_Proxy.list (7096)
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt1.mobile-gtalk.l.google.com
 DOMAIN,alt2-mtalk.google.com
@@ -3851,7 +3851,6 @@ DOMAIN-SUFFIX,meshrep.com
 DOMAIN-SUFFIX,mesotw.com
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,metacafe.com
 DOMAIN-SUFFIX,metacubex.one
 DOMAIN-SUFFIX,metafilter.com
